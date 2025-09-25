@@ -1,0 +1,27 @@
+{
+  "teams": [
+    { "name": "Equity", "severity": "1- All Apps", "frequency": 5, "avgMttr": 31 },
+    { "name": "MFD", "severity": "2- Some features or services", "frequency": 2, "avgMttr": 100 },
+    { "name": "CRT", "severity": "3- not visible to users", "frequency": 2, "avgMttr": 426 }
+  ],
+  "incidents": [
+    {
+      "id": "Rel-123",
+      "severity": "Sev-1",
+      "duration": 5,
+      "scope": "Datacenter-1",
+      "description": "Storage unit corrupted for one of the cluster",
+      "startTime": "05/15/24 12:30 PM",
+      "app": "edj.com and Mobile app"
+    },
+    {
+      "id": "Rel-345",
+      "severity": "Sev-2",
+      "duration": 2,
+      "scope": "Datacenter-2",
+      "description": "Power fluctuations issue on one of the Rack caused unstable servers",
+      "startTime": "05/17/24 06:14 AM",
+      "app": "Trading"
+    }
+  ]
+}

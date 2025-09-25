@@ -1,0 +1,69 @@
+.container {
+  padding: 0;
+  color: black;
+}
+
+.header {
+  background-color: #3b82f6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin: 15px;
+  justify-content: center;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+}
+
+.top-section {
+  display: flex;
+  gap: 20px;
+  margin: 20px;
+}
+
+.card {
+  flex: 1;
+  border: 2px solid limegreen;
+  border-radius: 10px;
+  background: #f9f9f9;
+  padding: 15px;
+}
+
+.card h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  text-decoration: underline;
+}
+
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.card th,
+.card td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+
+.full-width {
+  margin: 20px;
+}

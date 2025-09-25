@@ -1,0 +1,98 @@
+{
+  "teams": [
+    {
+      "name": "AppX",
+      "budget": "30 minutes",
+      "availability": 99,
+      "incidents": [
+        {
+          "severity": "All Apps",
+          "frequency": 0
+        },
+        {
+          "severity": "Some features or services",
+          "frequency": 0
+        },
+        {
+          "severity": "Not visible to users",
+          "frequency": 7
+        }
+      ]
+    },
+    {
+      "name": "AppY",
+      "budget": "30 minutes",
+      "availability": 100,
+      "incidents": [
+        {
+          "severity": "All Apps",
+          "frequency": 0
+        },
+        {
+          "severity": "Some features or services",
+          "frequency": 0
+        },
+        {
+          "severity": "Not visible to users",
+          "frequency": 7
+        }
+      ]
+    },
+    {
+      "name": "AppZ",
+      "budget": "60 minutes",
+      "availability": 100,
+      "incidents": [
+        {
+          "severity": "All Apps",
+          "frequency": 0
+        },
+        {
+          "severity": "Some features or services",
+          "frequency": 0
+        },
+        {
+          "severity": "Not visible to users",
+          "frequency": 6
+        }
+      ]
+    },
+     {
+      "name": "AppZ",
+      "budget": "0 minutes",
+      "availability": 100,
+      "incidents": [
+        {
+          "severity": "All Apps",
+          "frequency": 0
+        },
+        {
+          "severity": "Some features or services",
+          "frequency": 0
+        },
+        {
+          "severity": "Not visible to users",
+          "frequency": 6
+        }
+      ]
+    },{
+      "name": "AppZ",
+      "budget": "0 minutes",
+      "availability": 100,
+      "incidents": [
+        {
+          "severity": "All Apps",
+          "frequency": 0
+        },
+        {
+          "severity": "Some features or services",
+          "frequency": 0
+        },
+        {
+          "severity": "Not visible to users",
+          "frequency": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+
+.container {
+  height:100vh;
+  width: 100vw;
+  color: black;
+}
+
+.header {
+  background-color: #3b82f6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.teams-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 20px;
+}
+
+.team-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  align-items: stretch;
+}
+
+/*Shared styling for each card */
+.team-budget,
+.team-gauge,
+.team-incidents {
+  background: #f9f9f9;
+  border: 2px solid limegreen;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Budget section */
+.team-budget {
+  font-size: 18px;
+}
+
+.budget-time {
+  font-size: 36px;
+  color: blue;
+  margin: 0;
+}
+
+.budget-minutes {
+  font-size: 24px;
+  color: blue;
+  margin: 0;
+}
+
+/* Gauge section */
+.team-gauge h4 {
+  margin-bottom: 10px;
+}
+
+/* Incidents section */
+.team-incidents {
+  background: #fdfdfd;
+}
+
+.team-incidents h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.team-incidents table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.team-incidents th,
+.team-incidents td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+
+
+/* extra css */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}

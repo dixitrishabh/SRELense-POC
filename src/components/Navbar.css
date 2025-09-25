@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: yellow;  /* Yellow background */
+  padding: 12px 20px;
+}
+
+.navbar-brand {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;   /* Black brand text */
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;  /* space between links */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li {
+  display: inline;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: black;   /* Black text for links */
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.navbar-links a.active {
+  border-bottom: 2px solid black; /* underline active link */
+}
